@@ -10,6 +10,11 @@ AWS Character Creator is a character creation tool for the tabletop RPG 13th Age
 [Demo coming soon]
 
 ## Quick Start
+### NPM Package Dependencies
+* React Bootstrap
+* JSPDF
+* Axios
+
 
 ## Releases
 
